@@ -1,0 +1,12 @@
+F:\CollegePool\CollegePool.Data\bin\Debug\CollegePool.Data.dll.config
+F:\CollegePool\CollegePool.Data\bin\Debug\CollegePool.Data.dll
+F:\CollegePool\CollegePool.Data\bin\Debug\CollegePool.Data.pdb
+F:\CollegePool\CollegePool.Data\bin\Debug\EntityFramework.dll
+F:\CollegePool\CollegePool.Data\bin\Debug\EntityFramework.SqlServer.dll
+F:\CollegePool\CollegePool.Data\bin\Debug\EntityFramework.xml
+F:\CollegePool\CollegePool.Data\bin\Debug\EntityFramework.SqlServer.xml
+F:\CollegePool\CollegePool.Data\obj\Debug\CollegePool.Data.csproj.AssemblyReference.cache
+F:\CollegePool\CollegePool.Data\obj\Debug\CollegePool.Data.csproj.CoreCompileInputs.cache
+F:\CollegePool\CollegePool.Data\obj\Debug\CollegePool.Data.csproj.CopyComplete
+F:\CollegePool\CollegePool.Data\obj\Debug\CollegePool.Data.dll
+F:\CollegePool\CollegePool.Data\obj\Debug\CollegePool.Data.pdb

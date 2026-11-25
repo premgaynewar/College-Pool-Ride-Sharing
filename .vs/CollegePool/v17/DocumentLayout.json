@@ -1,0 +1,277 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\major project\\CollegePool\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\major project\\CollegePool\\CollegePool\\Views\\Login\\ForgotPasswordIndex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CollegePool\\Views\\Login\\ForgotPasswordIndex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\major project\\CollegePool\\CollegePool\\Views\\Ride\\RideIndex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CollegePool\\Views\\Ride\\RideIndex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\major project\\CollegePool\\CollegePool\\Models\\StudenRegistrationModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CollegePool\\Models\\StudenRegistrationModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\major project\\CollegePool\\CollegePool\\Content\\UserLogin.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CollegePool\\Content\\UserLogin.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\major project\\CollegePool\\CollegePool\\App_Start\\RouteConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CollegePool\\App_Start\\RouteConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\major project\\CollegePool\\CollegePool.Data\\tblStudenRider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CollegePool.Data\\tblStudenRider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\major project\\CollegePool\\CollegePool\\Views\\Login\\LoginIndex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CollegePool\\Views\\Login\\LoginIndex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\major project\\CollegePool\\CollegePool\\Controllers\\LoginController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CollegePool\\Controllers\\LoginController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\major project\\CollegePool\\CollegePool\\Controllers\\RideController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CollegePool\\Controllers\\RideController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\major project\\CollegePool\\CollegePool\\Views\\Ride\\RiderIndex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CollegePool\\Views\\Ride\\RiderIndex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\major project\\CollegePool\\CollegePool\\Views\\Login\\RegisterIndex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CollegePool\\Views\\Login\\RegisterIndex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\major project\\CollegePool\\CollegePool.Data\\App.Config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CollegePool.Data\\App.Config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\major project\\CollegePool\\CollegePool\\Web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CollegePool\\Web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\major project\\CollegePool\\CollegePool\\Content\\AddStudent.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CollegePool\\Content\\AddStudent.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\major project\\CollegePool\\CollegePool.Data\\tblStudenRegsitration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CollegePool.Data\\tblStudenRegsitration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\major project\\CollegePool\\CollegePool\\Views\\Shared\\_Layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CollegePool\\Views\\Shared\\_Layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RideIndex.cshtml",
+              "DocumentMoniker": "D:\\major project\\CollegePool\\CollegePool\\Views\\Ride\\RideIndex.cshtml",
+              "RelativeDocumentMoniker": "CollegePool\\Views\\Ride\\RideIndex.cshtml",
+              "ToolTip": "D:\\major project\\CollegePool\\CollegePool\\Views\\Ride\\RideIndex.cshtml",
+              "RelativeToolTip": "CollegePool\\Views\\Ride\\RideIndex.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAJ0DAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-25T15:06:00.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudenRegistrationModel.cs",
+              "DocumentMoniker": "D:\\major project\\CollegePool\\CollegePool\\Models\\StudenRegistrationModel.cs",
+              "RelativeDocumentMoniker": "CollegePool\\Models\\StudenRegistrationModel.cs",
+              "ToolTip": "D:\\major project\\CollegePool\\CollegePool\\Models\\StudenRegistrationModel.cs",
+              "RelativeToolTip": "CollegePool\\Models\\StudenRegistrationModel.cs",
+              "ViewState": "AQIAAFgBAAAAAAAAAAAjwGIBAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T15:06:00.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserLogin.js",
+              "DocumentMoniker": "D:\\major project\\CollegePool\\CollegePool\\Content\\UserLogin.js",
+              "RelativeDocumentMoniker": "CollegePool\\Content\\UserLogin.js",
+              "ToolTip": "D:\\major project\\CollegePool\\CollegePool\\Content\\UserLogin.js",
+              "RelativeToolTip": "CollegePool\\Content\\UserLogin.js",
+              "ViewState": "AQIAADoAAAAAAAAAAAAAAEAAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-11-25T15:06:00.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "D:\\major project\\CollegePool\\CollegePool\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "CollegePool\\App_Start\\RouteConfig.cs",
+              "ToolTip": "D:\\major project\\CollegePool\\CollegePool\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "CollegePool\\App_Start\\RouteConfig.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAQwAwAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T15:06:00.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "tblStudenRider.cs",
+              "DocumentMoniker": "D:\\major project\\CollegePool\\CollegePool.Data\\tblStudenRider.cs",
+              "RelativeDocumentMoniker": "CollegePool.Data\\tblStudenRider.cs",
+              "ToolTip": "D:\\major project\\CollegePool\\CollegePool.Data\\tblStudenRider.cs",
+              "RelativeToolTip": "CollegePool.Data\\tblStudenRider.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T15:06:00.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ForgotPasswordIndex.cshtml",
+              "DocumentMoniker": "D:\\major project\\CollegePool\\CollegePool\\Views\\Login\\ForgotPasswordIndex.cshtml",
+              "RelativeDocumentMoniker": "CollegePool\\Views\\Login\\ForgotPasswordIndex.cshtml",
+              "ToolTip": "D:\\major project\\CollegePool\\CollegePool\\Views\\Login\\ForgotPasswordIndex.cshtml",
+              "RelativeToolTip": "CollegePool\\Views\\Login\\ForgotPasswordIndex.cshtml",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAGEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-25T15:06:00.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginIndex.cshtml",
+              "DocumentMoniker": "D:\\major project\\CollegePool\\CollegePool\\Views\\Login\\LoginIndex.cshtml",
+              "RelativeDocumentMoniker": "CollegePool\\Views\\Login\\LoginIndex.cshtml",
+              "ToolTip": "D:\\major project\\CollegePool\\CollegePool\\Views\\Login\\LoginIndex.cshtml",
+              "RelativeToolTip": "CollegePool\\Views\\Login\\LoginIndex.cshtml",
+              "ViewState": "AQIAAIQAAAAAAAAAAAAiwJEAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-25T15:06:00.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "D:\\major project\\CollegePool\\CollegePool\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "CollegePool\\Controllers\\LoginController.cs",
+              "ToolTip": "D:\\major project\\CollegePool\\CollegePool\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "CollegePool\\Controllers\\LoginController.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAQwBUAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T15:06:00.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RideController.cs",
+              "DocumentMoniker": "D:\\major project\\CollegePool\\CollegePool\\Controllers\\RideController.cs",
+              "RelativeDocumentMoniker": "CollegePool\\Controllers\\RideController.cs",
+              "ToolTip": "D:\\major project\\CollegePool\\CollegePool\\Controllers\\RideController.cs",
+              "RelativeToolTip": "CollegePool\\Controllers\\RideController.cs",
+              "ViewState": "AQIAAE8AAAAAAAAAAAAWwFcAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T15:06:00.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RiderIndex.cshtml",
+              "DocumentMoniker": "D:\\major project\\CollegePool\\CollegePool\\Views\\Ride\\RiderIndex.cshtml",
+              "RelativeDocumentMoniker": "CollegePool\\Views\\Ride\\RiderIndex.cshtml",
+              "ToolTip": "D:\\major project\\CollegePool\\CollegePool\\Views\\Ride\\RiderIndex.cshtml",
+              "RelativeToolTip": "CollegePool\\Views\\Ride\\RiderIndex.cshtml",
+              "ViewState": "AQIAAGwCAAAAAAAAAAAAAHACAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-25T15:06:00.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RegisterIndex.cshtml",
+              "DocumentMoniker": "D:\\major project\\CollegePool\\CollegePool\\Views\\Login\\RegisterIndex.cshtml",
+              "RelativeDocumentMoniker": "CollegePool\\Views\\Login\\RegisterIndex.cshtml",
+              "ToolTip": "D:\\major project\\CollegePool\\CollegePool\\Views\\Login\\RegisterIndex.cshtml",
+              "RelativeToolTip": "CollegePool\\Views\\Login\\RegisterIndex.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-25T15:06:00.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "App.Config",
+              "DocumentMoniker": "D:\\major project\\CollegePool\\CollegePool.Data\\App.Config",
+              "RelativeDocumentMoniker": "CollegePool.Data\\App.Config",
+              "ToolTip": "D:\\major project\\CollegePool\\CollegePool.Data\\App.Config",
+              "RelativeToolTip": "CollegePool.Data\\App.Config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-11-25T15:06:00.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\major project\\CollegePool\\CollegePool\\Web.config",
+              "RelativeDocumentMoniker": "CollegePool\\Web.config",
+              "ToolTip": "D:\\major project\\CollegePool\\CollegePool\\Web.config",
+              "RelativeToolTip": "CollegePool\\Web.config",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABEAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-11-25T15:06:00.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AddStudent.js",
+              "DocumentMoniker": "D:\\major project\\CollegePool\\CollegePool\\Content\\AddStudent.js",
+              "RelativeDocumentMoniker": "CollegePool\\Content\\AddStudent.js",
+              "ToolTip": "D:\\major project\\CollegePool\\CollegePool\\Content\\AddStudent.js",
+              "RelativeToolTip": "CollegePool\\Content\\AddStudent.js",
+              "ViewState": "AQIAACgAAAAAAAAAAAAUwFAAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-11-25T15:06:00.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "tblStudenRegsitration.cs",
+              "DocumentMoniker": "D:\\major project\\CollegePool\\CollegePool.Data\\tblStudenRegsitration.cs",
+              "RelativeDocumentMoniker": "CollegePool.Data\\tblStudenRegsitration.cs",
+              "ToolTip": "D:\\major project\\CollegePool\\CollegePool.Data\\tblStudenRegsitration.cs",
+              "RelativeToolTip": "CollegePool.Data\\tblStudenRegsitration.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAA4AAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T15:06:00.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\major project\\CollegePool\\CollegePool\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CollegePool\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\major project\\CollegePool\\CollegePool\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CollegePool\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAKgCAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-25T15:06:00.492Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

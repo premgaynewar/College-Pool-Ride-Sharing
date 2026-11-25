@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33213.308
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CollegePool", "CollegePool\CollegePool.csproj", "{D000EC72-17F5-45CA-ADC1-12C744177DCA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CollegePool.Data", "CollegePool.Data\CollegePool.Data.csproj", "{F5B91F0E-8364-413D-B481-BC88DD97DA46}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D000EC72-17F5-45CA-ADC1-12C744177DCA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D000EC72-17F5-45CA-ADC1-12C744177DCA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D000EC72-17F5-45CA-ADC1-12C744177DCA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D000EC72-17F5-45CA-ADC1-12C744177DCA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F5B91F0E-8364-413D-B481-BC88DD97DA46}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F5B91F0E-8364-413D-B481-BC88DD97DA46}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F5B91F0E-8364-413D-B481-BC88DD97DA46}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F5B91F0E-8364-413D-B481-BC88DD97DA46}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {34787387-23A9-4061-AAB4-E2C6EC28DB41}
+	EndGlobalSection
+EndGlobal

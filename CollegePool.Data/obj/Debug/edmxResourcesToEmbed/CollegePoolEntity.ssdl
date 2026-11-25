@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="CollagePoolModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="tblRideRequest">
+    <Key>
+      <PropertyRef Name="RequestId" />
+    </Key>
+    <Property Name="RequestId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="StudentId" Type="int" />
+    <Property Name="RiderId" Type="int" />
+    <Property Name="RequestTime" Type="datetime" />
+    <Property Name="Status" Type="varchar" MaxLength="50" />
+    <Property Name="PickupLat" Type="float" />
+    <Property Name="PickupLng" Type="float" />
+    <Property Name="DestLat" Type="float" />
+    <Property Name="DestLng" Type="float" />
+  </EntityType>
+  <EntityType Name="tblStudenRegsitration">
+    <Key>
+      <PropertyRef Name="StudentId" />
+    </Key>
+    <Property Name="StudentId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="StudenName" Type="nvarchar" MaxLength="56" />
+    <Property Name="MobileNo" Type="nvarchar" MaxLength="12" />
+    <Property Name="VechicalNo" Type="nvarchar" MaxLength="56" />
+    <Property Name="Password" Type="nvarchar" MaxLength="56" />
+    <Property Name="CreatedDate" Type="nvarchar" MaxLength="56" />
+  </EntityType>
+  <EntityType Name="tblStudenRider">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="StudentId" Type="int" />
+    <Property Name="IsRider" Type="bit" />
+    <Property Name="RiderDate" Type="datetime" />
+    <Property Name="Latitude" Type="float" />
+    <Property Name="Longitude" Type="float" />
+    <Property Name="IsOnline" Type="bit" />
+    <Property Name="AvailableSeats" Type="int" />
+  </EntityType>
+  <EntityContainer Name="CollagePoolModelStoreContainer">
+    <EntitySet Name="tblRideRequest" EntityType="Self.tblRideRequest" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="tblStudenRegsitration" EntityType="Self.tblStudenRegsitration" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="tblStudenRider" EntityType="Self.tblStudenRider" Schema="dbo" store:Type="Tables" />
+  </EntityContainer>
+</Schema>

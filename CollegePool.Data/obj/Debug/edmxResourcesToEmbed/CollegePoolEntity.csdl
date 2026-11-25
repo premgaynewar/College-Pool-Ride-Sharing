@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="CollagePoolModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="tblStudenRegsitration">
+    <Key>
+      <PropertyRef Name="StudentId" />
+    </Key>
+    <Property Name="StudentId" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="StudenName" Type="String" MaxLength="56" FixedLength="false" Unicode="true" />
+    <Property Name="MobileNo" Type="String" MaxLength="12" FixedLength="false" Unicode="true" />
+    <Property Name="VechicalNo" Type="String" MaxLength="56" FixedLength="false" Unicode="true" />
+    <Property Name="Password" Type="String" MaxLength="56" FixedLength="false" Unicode="true" />
+    <Property Name="CreatedDate" Type="String" MaxLength="56" FixedLength="false" Unicode="true" />
+  </EntityType>
+  <EntityType Name="tblStudenRider">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="StudentId" Type="Int32" />
+    <Property Name="IsRider" Type="Boolean" />
+    <Property Name="RiderDate" Type="DateTime" Precision="3" />
+    <Property Name="Latitude" Type="Double" />
+    <Property Name="Longitude" Type="Double" />
+    <Property Name="IsOnline" Type="Boolean" />
+    <Property Name="AvailableSeats" Type="Int32" />
+  </EntityType>
+  <EntityContainer Name="CollagePoolEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="tblStudenRegsitrations" EntityType="Self.tblStudenRegsitration" />
+    <EntitySet Name="tblStudenRiders" EntityType="Self.tblStudenRider" />
+    <EntitySet Name="tblRideRequests" EntityType="CollagePoolModel.tblRideRequest" />
+  </EntityContainer>
+  <EntityType Name="tblRideRequest">
+    <Key>
+      <PropertyRef Name="RequestId" />
+    </Key>
+    <Property Name="RequestId" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="StudentId" Type="Int32" />
+    <Property Name="RiderId" Type="Int32" />
+    <Property Name="RequestTime" Type="DateTime" Precision="3" />
+    <Property Name="Status" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="PickupLat" Type="Double" />
+    <Property Name="PickupLng" Type="Double" />
+    <Property Name="DestLat" Type="Double" />
+    <Property Name="DestLng" Type="Double" />
+  </EntityType>
+</Schema>

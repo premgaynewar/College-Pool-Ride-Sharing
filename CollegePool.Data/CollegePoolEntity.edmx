@@ -1,0 +1,168 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+    <Schema Namespace="CollagePoolModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <EntityType Name="tblRideRequest">
+          <Key>
+            <PropertyRef Name="RequestId" />
+          </Key>
+          <Property Name="RequestId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="StudentId" Type="int" />
+          <Property Name="RiderId" Type="int" />
+          <Property Name="RequestTime" Type="datetime" />
+          <Property Name="Status" Type="varchar" MaxLength="50" />
+          <Property Name="PickupLat" Type="float" />
+          <Property Name="PickupLng" Type="float" />
+          <Property Name="DestLat" Type="float" />
+          <Property Name="DestLng" Type="float" />
+        </EntityType>
+        <EntityType Name="tblStudenRegsitration">
+          <Key>
+            <PropertyRef Name="StudentId" />
+          </Key>
+          <Property Name="StudentId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="StudenName" Type="nvarchar" MaxLength="56" />
+          <Property Name="MobileNo" Type="nvarchar" MaxLength="12" />
+          <Property Name="VechicalNo" Type="nvarchar" MaxLength="56" />
+          <Property Name="Password" Type="nvarchar" MaxLength="56" />
+          <Property Name="CreatedDate" Type="nvarchar" MaxLength="56" />
+        </EntityType>
+        <EntityType Name="tblStudenRider">
+          <Key>
+            <PropertyRef Name="Id" />
+          </Key>
+          <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="StudentId" Type="int" />
+          <Property Name="IsRider" Type="bit" />
+          <Property Name="RiderDate" Type="datetime" />
+          <Property Name="Latitude" Type="float" />
+          <Property Name="Longitude" Type="float" />
+          <Property Name="IsOnline" Type="bit" />
+          <Property Name="AvailableSeats" Type="int" />
+        </EntityType>
+        <EntityContainer Name="CollagePoolModelStoreContainer">
+          <EntitySet Name="tblRideRequest" EntityType="Self.tblRideRequest" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="tblStudenRegsitration" EntityType="Self.tblStudenRegsitration" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="tblStudenRider" EntityType="Self.tblStudenRider" Schema="dbo" store:Type="Tables" />
+        </EntityContainer>
+      </Schema></edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="CollagePoolModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityType Name="tblStudenRegsitration">
+          <Key>
+            <PropertyRef Name="StudentId" />
+          </Key>
+          <Property Name="StudentId" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="StudenName" Type="String" MaxLength="56" FixedLength="false" Unicode="true" />
+          <Property Name="MobileNo" Type="String" MaxLength="12" FixedLength="false" Unicode="true" />
+          <Property Name="VechicalNo" Type="String" MaxLength="56" FixedLength="false" Unicode="true" />
+          <Property Name="Password" Type="String" MaxLength="56" FixedLength="false" Unicode="true" />
+          <Property Name="CreatedDate" Type="String" MaxLength="56" FixedLength="false" Unicode="true" />
+        </EntityType>
+        <EntityType Name="tblStudenRider">
+          <Key>
+            <PropertyRef Name="Id" />
+          </Key>
+          <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="StudentId" Type="Int32" />
+          <Property Name="IsRider" Type="Boolean" />
+          <Property Name="RiderDate" Type="DateTime" Precision="3" />
+          <Property Name="Latitude" Type="Double" />
+          <Property Name="Longitude" Type="Double" />
+          <Property Name="IsOnline" Type="Boolean" />
+          <Property Name="AvailableSeats" Type="Int32" />
+        </EntityType>
+        <EntityContainer Name="CollagePoolEntities" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="tblStudenRegsitrations" EntityType="Self.tblStudenRegsitration" />
+          <EntitySet Name="tblStudenRiders" EntityType="Self.tblStudenRider" />
+          <EntitySet Name="tblRideRequests" EntityType="CollagePoolModel.tblRideRequest" />
+        </EntityContainer>
+        <EntityType Name="tblRideRequest">
+          <Key>
+            <PropertyRef Name="RequestId" />
+          </Key>
+          <Property Name="RequestId" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="StudentId" Type="Int32" />
+          <Property Name="RiderId" Type="Int32" />
+          <Property Name="RequestTime" Type="DateTime" Precision="3" />
+          <Property Name="Status" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="PickupLat" Type="Double" />
+          <Property Name="PickupLng" Type="Double" />
+          <Property Name="DestLat" Type="Double" />
+          <Property Name="DestLng" Type="Double" />
+        </EntityType>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="CollagePoolModelStoreContainer" CdmEntityContainer="CollagePoolEntities">
+          <EntitySetMapping Name="tblStudenRegsitrations">
+            <EntityTypeMapping TypeName="CollagePoolModel.tblStudenRegsitration">
+              <MappingFragment StoreEntitySet="tblStudenRegsitration">
+                <ScalarProperty Name="StudentId" ColumnName="StudentId" />
+                <ScalarProperty Name="StudenName" ColumnName="StudenName" />
+                <ScalarProperty Name="MobileNo" ColumnName="MobileNo" />
+                <ScalarProperty Name="VechicalNo" ColumnName="VechicalNo" />
+                <ScalarProperty Name="Password" ColumnName="Password" />
+                <ScalarProperty Name="CreatedDate" ColumnName="CreatedDate" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="tblStudenRiders">
+            <EntityTypeMapping TypeName="CollagePoolModel.tblStudenRider">
+              <MappingFragment StoreEntitySet="tblStudenRider">
+                <ScalarProperty Name="AvailableSeats" ColumnName="AvailableSeats" />
+                <ScalarProperty Name="IsOnline" ColumnName="IsOnline" />
+                <ScalarProperty Name="Longitude" ColumnName="Longitude" />
+                <ScalarProperty Name="Latitude" ColumnName="Latitude" />
+                <ScalarProperty Name="Id" ColumnName="Id" />
+                <ScalarProperty Name="StudentId" ColumnName="StudentId" />
+                <ScalarProperty Name="IsRider" ColumnName="IsRider" />
+                <ScalarProperty Name="RiderDate" ColumnName="RiderDate" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="tblRideRequests">
+            <EntityTypeMapping TypeName="CollagePoolModel.tblRideRequest">
+              <MappingFragment StoreEntitySet="tblRideRequest">
+                <ScalarProperty Name="DestLng" ColumnName="DestLng" />
+                <ScalarProperty Name="DestLat" ColumnName="DestLat" />
+                <ScalarProperty Name="PickupLng" ColumnName="PickupLng" />
+                <ScalarProperty Name="PickupLat" ColumnName="PickupLat" />
+                <ScalarProperty Name="Status" ColumnName="Status" />
+                <ScalarProperty Name="RequestTime" ColumnName="RequestTime" />
+                <ScalarProperty Name="RiderId" ColumnName="RiderId" />
+                <ScalarProperty Name="StudentId" ColumnName="StudentId" />
+                <ScalarProperty Name="RequestId" ColumnName="RequestId" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="true" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="false" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="None" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>
